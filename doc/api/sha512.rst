@@ -1,0 +1,7 @@
+sha512 module
+==========
+
+.. automodule:: puresnmp_plugins.auth.sha512
+   :members:
+   :undoc-members:
+   :show-inheritance:

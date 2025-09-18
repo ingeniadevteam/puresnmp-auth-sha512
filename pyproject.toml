@@ -1,0 +1,38 @@
+[project]
+name = "puresnmp-auth-sha512"
+version = "1.0.0"
+description = "Implementation for SNMPv3 auth in puresnmp"
+authors = [{name="Víctor Navarro", email="vicnala@gmail.com"}]
+license = {text="MIT"}
+readme = "README.rst"
+dependencies = [
+    "cryptography >= 38.0.1",
+]
+
+[project.urls]
+homepage = "https://pypi.org/project/puresnmp/"
+repository = "https://github.com/vicnala/puresnmp-auth-sha512"
+
+[project.optional-dependencies]
+dev = [
+    "mypy",
+    "black",
+    "pylint",
+    "sphinx",
+    "furo",
+]
+test = [
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "--cov=puresnmp_plugins --cov-report=term-missing --cov-fail-under=100"
+testpaths = [
+    "tests",
+]
+
+[build-system]
+requires = ["setuptools >= 64.0"]
+build-backend = "setuptools.build_meta"
