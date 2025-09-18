@@ -11,7 +11,7 @@ from importlib.metadata import version as get_version
 project = "puresnmp-auth-sha512"
 copyright = "2024, Víctor Navarro"
 author = "Víctor Navarro"
-release = get_version("puresnmp_crypto")
+release = get_version("puresnmp_auth_sha512")
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration

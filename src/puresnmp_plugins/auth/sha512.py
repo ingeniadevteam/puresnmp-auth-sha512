@@ -1,5 +1,5 @@
 """
-This module provides the plugin for SHA-based authentication
+This module provides the plugin for SHA512-based authentication
 """
 
 import hashlib
